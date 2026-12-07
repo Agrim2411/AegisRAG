@@ -216,21 +216,13 @@ The first two must create incidents. The healthy deployment must return `no_inci
 
 ## Project learning and interview guides
 
-Read the two main Word guides in order, and use the reference for lookup:
+Read the two current Word guides in order. Each has a matching PDF for reading:
 
-1. [Project Guide](output/docx/01_AegisRAG_Project_Guide.docx): learn the purpose, architecture, terminology, design choices, limitations, and how to explain the project in an interview.
-2. [Code Journey Guide](output/docx/02_AegisRAG_Code_Guide.docx): follow requests through the important code, understand each technology's role, and inspect worked-example values beside the steps that produce them.
-3. [Code Reference](output/docx/03_AegisRAG_Code_Reference.docx): look up application files and functions, review model fields and tests, and practise deeper interview questions and additional exercises.
+1. [Project Guide](output/docx/01_AegisRAG_Project_Guide.docx) | [PDF](output/pdf/01_AegisRAG_Project_Guide.pdf): purpose, accurate HLD, data and request flows, design trade-offs, system boundaries, deployment, and interview story.
+2. [Code Reference Guide](output/docx/02_AegisRAG_Code_Reference_Guide.docx) | [PDF](output/pdf/02_AegisRAG_Code_Reference_Guide.pdf): startup wiring, API contracts, ingestion/query/incident journeys, important code excerpts, technology roles, file map, and SDE-2 interview questions.
 
-The Project Guide and Code Journey Guide form the main learning path. Use the Code Reference as needed rather than reading every file description in sequence. The guides retain diagrams, worked examples, chapter checkpoints with answers, interview follow-ups, and practice assessments. Opening-page links help you navigate. The Word files replace the earlier interview Markdown, PDF, and text drafts.
+The Code Reference Guide explains the key implementation paths; it is not a line-by-line substitute for reading the source. The earlier three-guide set has been consolidated into these two guides.
 
-Run the code guide's local walkthrough from the repository root after installing the developer dependencies:
-
-```bash
-.venv/bin/python output/learning_lab/run_walkthrough.py
-```
-
-The exercise uses local providers and a fresh study database per run, checks successful and failing requests, and saves its observations under `output/learning_lab/run_*`. These generated results are ignored by Git. Follow the guide's HTTP exercises and answer its checkpoints without notes to assess your readiness.
 
 ## Production profile
 
